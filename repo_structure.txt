@@ -1,0 +1,24 @@
+logistics-sr-data-analysis/
+├─ README.md
+├─ LICENSE
+├─ .gitignore
+├─ environment.yml
+├─ requirements.txt
+├─ config.yaml
+├─ data/
+│  ├─ raw/                 # generated CSVs
+│  ├─ processed/           # cleaned/feature tables
+│  └─ README.md
+├─ reports/
+│  ├─ figures/             # PNGs created by scripts
+│  └─ tables/              # CSV outputs (scorecards, KPI tables)
+├─ src/
+│  ├─ __init__.py
+│  ├─ utils.py
+│  ├─ generate_data.py
+│  ├─ validate_data.py
+│  ├─ etl.py
+│  ├─ analysis_kpis.py
+│  ├─ analysis_business_questions.py
+│  └─ model_delay_risk.py
+└─ run_pipeline.py

@@ -1,0 +1,18 @@
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  reports_tables_dir: "reports/tables"
+  reports_figures_dir: "reports/figures"
+
+data_generation:
+  n_shipments: 60000
+  start_date: "2024-01-01"
+  end_date: "2024-12-31"
+  n_hubs: 8
+  n_carriers: 6
+  lanes_per_hub_pair: 1
+  weather_shock_probability: 0.06
+
+modeling:
+  test_size: 0.25
+  random_state: 42
